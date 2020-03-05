@@ -14,7 +14,7 @@ Pour les templates il faut que le footer apparaisse dans toutes les pages ce qui
 ## Refonte formulaire de contact
 Pour cette partie le client souhaite refonter le formulaire de contact et le replacer par celui qui existe déjà dans la page contact.html.
 Pour cela vous avez une créa formulaire dans le répertoire **crea**.
-Tous les fichier du répertoires template ont une extension .html il faudrat changer l'extension .php voir .inc.php pour mieux gérer les affichage dynamiques. 
+Tous les fichier du répertoires template ont une extension .html il faudrat changer l'extension .php voir .inc.php pour mieux gérer les affichages dynamiques. 
 
 ## La BDD
 Dans le répertoire bdd vous trouverez une base de donnée et table pour l'insertion des données inscriptions des étudiants qui est simplement structurée.
