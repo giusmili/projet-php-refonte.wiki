@@ -1,1 +1,1 @@
-# Projet de refonte d'un site de formation web
+L'EDW (Ecole du web) vous confie la refonte de leur site web. Le client souhaite une refonte au niveau de la structuration des pages qui présentent des défauts au niveau accessibilité et SEO : un peu plus de visibilité dans les moteurs de recherche.
